@@ -5,7 +5,7 @@ layout: blank
 <GalleryCarousel :depiction-id="[1058997,1059008,1106920,1106919,1106932,1106926,1106927,1106931,1106937,1106929,1106936,1106924,1106925,1106929,1106933,1106934,1106935]" height="470px">
   <div class="flex flex-col justify-center items-center w-full h-full bg-black/25 text-white gap-4 px-4 box-border">
     <span class="text-4xl font-medium">{{ app:project_name }}</span>
-    <p class="text-lg sm:text-xl">A comprehensive source of knowledge on the world’s stoneflies, curated by the Plecoptera Species File group</p>
+    <p class="text-lg sm:text-xl">A taxonomic database of the world’s stoneflies, curated by the Plecoptera Species File group</p>
     <div class="mx-auto flex flex-col items-center mt-6 sm:mt-10 w-full">
       <autocomplete-otu class="w-full sm:w-96 text-base-content ml-2 sm:ml-0" placeholder="Search by taxon name" autofocus/>
         <p class="text-sm sm:text-base"><em>Try searching any taxa from order <router-link to="/otus/890815">Plecoptera</router-link> to subspecies!</em></p>
